@@ -1,0 +1,2 @@
+# skylynx-platform
+my blog
